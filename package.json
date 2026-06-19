@@ -1,0 +1,16 @@
+{
+  "name": "telegram-bot-sender",
+  "version": "5.0.0",
+  "description": "Telegram Bot Sender with Infinite Loop",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "node-telegram-bot-api": "^0.64.0",
+    "fs": "^0.0.1-security",
+    "cors": "^2.8.5"
+  }
+}
